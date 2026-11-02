@@ -7,8 +7,8 @@ type: reference
 *Phandelver and Below: The Shattered Obelisk*, run by Ron using D&D 5.5. As of [[2026-11-01]] (Session Zero): characters made, no play yet.
 
 ## The Party
-- [[Griv]] — tiefling druid (Austin).
-- [[Haken]] — dwarf fighter (Kai); in line to lead the clan Haken shares with Varrik.
+- [[Gryv]] — tiefling druid (Austin).
+- [[Haken]] — dwarf fighter (Kye); in line to lead the clan Haken shares with Varrik.
 - [[Jasper]] — gnome rogue becoming a cleric of the [[Church of Mystra]] (Mike).
 - [[Varrik]] — dwarf wizard (David); working with Jasper and the church to publish his work.
 - August's wild magic sorcerer — not yet named.
@@ -23,7 +23,7 @@ type: reference
 - What is the clan called, and how exactly are Haken and Varrik related?
 - Why might Varrik's catalog have to be published through the church?
 - Who is August's character, and how are they tied to the driving NPCs?
-- How does Griv fit into the story?
+- How does Gryv fit into the story?
 
 ## Table
 - Sundays: arrive 9:30, start 10am, about 3 hours. Mike hosts; the group uses Discord.

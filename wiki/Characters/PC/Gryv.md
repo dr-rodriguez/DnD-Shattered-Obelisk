@@ -1,6 +1,6 @@
 ---
 type: character
-name: "Griv"
+name: "Gryv"
 character-type: "PC"
 species: "Tiefling"
 class: "Druid"
@@ -8,12 +8,12 @@ player: "Austin"
 status: "alive"
 aliases: []
 tags:
-  - Griv
+  - Gryv
 ---
 
-# Griv
+# Gryv
 
-Tiefling druid played by Austin. How Griv connects to the rest of the story is still to be seen ([[2026-11-01]]).
+Tiefling druid played by Austin. How Gryv connects to the rest of the story is still to be seen ([[2026-11-01]]).
 
 ## Details
 - No ties to the other characters established yet ([[2026-11-01]]).

@@ -11,9 +11,9 @@ pages: 1
 
 **Session Zero**
 
-- Austin - Griv - Tiefling Druid
+- Austin - Gryv - Tiefling Druid
 - Ron - GM
-- Kai - Haken - Dwarf fighter
+- Kye - Haken - Dwarf fighter
 - David - Varrik - Dwarf Wizard
 - Mike (will host) - Jasper (Rogue/cleric)
 - August - ??? - Sorcerer Wild Magic

@@ -11,8 +11,8 @@ Catalog of every page in the wiki. Updated on every ingest. See [[Overview]] for
 
 ## Characters
 - [[Characters]] — Roster of PCs and NPCs.
-  - [[Griv]] — Tiefling druid (Austin).
-  - [[Haken]] — Dwarf fighter (Kai); heir to the clan.
+  - [[Gryv]] — Tiefling druid (Austin).
+  - [[Haken]] — Dwarf fighter (Kye); heir to the clan.
   - [[Jasper]] — Gnome rogue/cleric of Mystra (Mike).
   - [[Varrik]] — Dwarf wizard (David); publishing through the church.
 

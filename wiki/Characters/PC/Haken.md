@@ -4,7 +4,7 @@ name: "Haken"
 character-type: "PC"
 species: "Dwarf"
 class: "Fighter"
-player: "Kai"
+player: "Kye"
 status: "alive"
 aliases: []
 tags:
@@ -13,7 +13,7 @@ tags:
 
 # Haken
 
-Dwarf fighter played by Kai. In line to take over the clan Haken shares with [[Varrik]]; looking for artifacts and meeting an uncle ([[2026-11-01]]).
+Dwarf fighter played by Kye. In line to take over the clan Haken shares with [[Varrik]]; looking for artifacts and meeting an uncle ([[2026-11-01]]).
 
 ## Details
 - **Clan:** same clan as Varrik, and in line to take it over. The exact relationship to Varrik and the clan's name are still to be decided ([[2026-11-01]]).
