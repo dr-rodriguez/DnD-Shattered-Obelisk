@@ -1,0 +1,21 @@
+# Log
+
+Append-only history of ingests, queries, lints and schema changes. Newest at the bottom. List entries with `grep "^## \[" wiki/log.md`.
+
+## [2026-11-02] schema | Vault set up as an LLM wiki
+Created `CLAUDE.md`, the `ingest` / `query` / `lint` skills (with `lint_wiki.py`), `raw/2026/`, and the wiki skeleton: `index.md`, `log.md`, `Overview.md`, and hubs for Sessions, Characters (PC/NPC), Locations, Factions, Quests, Items and Lore.
+
+## [2026-11-02] schema | qmd search collection
+Added the vault as qmd collection `shattered-obelisk` (whole vault, `**/*.md`) with a root context, and embedded it. `query` searches it; `ingest` refreshes it after each run.
+
+## [2026-11-02] schema | transcribe skill
+Added `.claude/skills/transcribe` (photo → `raw/YYYY/YYYY-MM-DD_handwritten.md`, with `word[?]` / `[illegible]` markers and Transcriber Notes), written for Haiku/Sonnet. `ingest` now hands photo transcription to it. Session numbering may start at 0 (Session Zero). Transcribed `2026-11-01_handwritten-1.jpg` (Session Zero); awaiting review before ingest.
+
+## [2026-11-02] schema | transcription rules revised
+Per user: photos stay out of the vault (deleted `raw/2026/2026-11-01_handwritten-1.jpg`, removed its embed); transcriptions fix common typos but keep proper nouns as written; raw notes carry `session:` in frontmatter, sessions identified by date. Lint now warns on any non-markdown file in `raw/`. User reviewed `2026-11-01_handwritten.md`.
+
+## [2026-11-02] schema | dictate skill
+Added `.claude/skills/dictate` (speech-to-text recap → `raw/YYYY/YYYY-MM-DD_dictation.md`: punctuation, paragraphs, filler removed, names matched to existing notes, hedges kept, Dictation Notes for review), written for Haiku/Sonnet. Noted in `CLAUDE.md` that the notes are David's (Varrik's player). Wrote `2026-11-01_dictation.md` (Session Zero); awaiting review before ingest.
+
+## [2026-11-02] ingest | Session 0 (2026-11-01)
+Sources: 2026-11-01_handwritten, 2026-11-01_dictation (consolidated into one note; ingest skill now states one session note per date). Created: Sessions/2026/2026-11-01, Characters/PC/{Griv, Haken, Jasper, Varrik}, Factions/Church of Mystra, Lore/Deities. Updated: Characters, Factions, Quests (new Character Goals section), Lore, Overview, index. Left for later: clan name, August's character's name (roster row only), Church of Mystra stance left empty.
