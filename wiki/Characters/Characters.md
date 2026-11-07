@@ -11,10 +11,10 @@ Everyone the party has met. PCs and notable NPCs have their own pages under `PC/
 | Character | Player | Species / Class | Notes |
 | --- | --- | --- | --- |
 | [[Gryv]] | Austin | Tiefling / Druid | Story connection still to come. |
-| [[Haken]] | Kye | Dwarf / Fighter | Same clan as Varrik; in line to lead it. |
+| [[Hakon]] | Kye | Dwarf / Fighter | Same clan as Varrik; in line to lead it. |
 | [[Jasper]] | Mike | Gnome / Rogue, becoming Cleric | [[Church of Mystra]], trickery domain; Varrik's publishing contact. |
-| [[Varrik]] | David | Dwarf / Wizard | Same clan as Haken; publishing through the Church of Mystra. |
-| *(unnamed)* | August | ? / Wild Magic Sorcerer | Not yet named; likely tied to the driving NPCs ([[2026-11-01]]). |
+| [[Varrik]] | David | Dwarf / Wizard | Same clan as Hakon; publishing through the Church of Mystra. |
+| [[Echo]] | August | ? / Wild Magic Sorcerer | Likely tied to the driving NPCs ([[2026-11-01]]). |
 
 GM: Ron.
 
@@ -22,4 +22,4 @@ GM: Ron.
 
 | NPC | Where met | Role / Notes | Status | First seen |
 | --- | --- | --- | --- | --- |
-| Haken's uncle | — | Haken is meeting an uncle; nothing more known. | unknown | [[2026-11-01]] |
+| Hakon's uncle | — | Hakon is meeting an uncle; nothing more known. | unknown | [[2026-11-01]] |

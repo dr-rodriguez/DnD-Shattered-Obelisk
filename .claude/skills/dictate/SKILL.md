@@ -62,7 +62,7 @@ recorded: <today's date, YYYY-MM-DD>
 
 ### Dictation Notes
 One bullet per item. Include:
-- Every name you changed or matched: `"Barrack" → "Varrik" (matched handwritten notes)`. Names that came through already matching a known spelling don't need a bullet; summarize them in one line (`Names match the handwritten notes: Haken, Varrik, ...`).
+- Every name you changed or matched: `"Barrack" → "Varrik" (matched handwritten notes)`. Names that came through already matching a known spelling don't need a bullet; summarize them in one line (`Names match the handwritten notes: Hakon, Varrik, ...`).
 - Every `Name[?]` and any word you couldn't make sense of, quoted with your best guess.
 - Misheard words you fixed that change meaning (not routine filler or punctuation).
 - Anything that contradicts other raw notes for the same date, quoting both. Don't resolve it.

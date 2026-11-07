@@ -54,7 +54,7 @@ Line breaks and spacing on the page don't need preserving. Every written word do
 | An arrow | `→` (or `←`, `↑`, `↓`) |
 | Crossed-out text you can still read | `~~text~~` |
 | Crossed-out text you can't read | `~~[illegible]~~` |
-| A word you're unsure of | your best reading + `[?]`, e.g. `Haken[?]` |
+| A word you're unsure of | your best reading + `[?]`, e.g. `Hakon[?]` |
 | A word you can't read at all | `[illegible]` |
 | Question marks written on the page (e.g. `???`) | write them as is, and note in Transcriber Notes that they're on the page |
 | Circled or boxed text | the text, plus `*(circled)*` after it |

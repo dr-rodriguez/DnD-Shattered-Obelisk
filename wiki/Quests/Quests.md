@@ -11,7 +11,7 @@ Hooks, jobs and plotlines, by status. Quests spanning several sessions get their
 
 ## Character Goals
 Personal aims from backstories, not yet quests.
-- [[Haken]] — find artifacts; meet an uncle ([[2026-11-01]]).
+- [[Hakon]] — find artifacts; meet an uncle ([[2026-11-01]]).
 - [[Varrik]] — get work and publish his catalog, through the [[Church of Mystra]] ([[2026-11-01]]).
 
 ## Completed

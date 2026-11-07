@@ -13,15 +13,15 @@ pages: 1
 
 - Austin - Gryv - Tiefling Druid
 - Ron - GM
-- Kye - Haken - Dwarf fighter
+- Kye - Hakon - Dwarf fighter
 - David - Varrik - Dwarf Wizard
 - Mike (will host) - Jasper (Rogue/cleric)
-- August - ??? - Sorcerer Wild Magic
+- August - Echo - Sorcerer Wild Magic
 
 Jasper - Church of Mystra
 - control freak, gnome
 
-Haken - in line to take over clan
+Hakon - in line to take over clan
 - looking for artifacts, meeting uncle
 
 Sunday

@@ -8,10 +8,10 @@ type: reference
 
 ## The Party
 - [[Gryv]] — tiefling druid (Austin).
-- [[Haken]] — dwarf fighter (Kye); in line to lead the clan Haken shares with Varrik.
+- [[Hakon]] — dwarf fighter (Kye); in line to lead the clan Hakon shares with Varrik.
 - [[Jasper]] — gnome rogue becoming a cleric of the [[Church of Mystra]] (Mike).
 - [[Varrik]] — dwarf wizard (David); working with Jasper and the church to publish his work.
-- August's wild magic sorcerer — not yet named.
+- [[Echo]] — wild magic sorcerer (August).
 
 ## Where We Are
 - Session one is expected to open with the party **on the road**, already acquainted ([[2026-11-01]]).
@@ -20,9 +20,9 @@ type: reference
 - None yet. Character goals are tracked in [[Quests]].
 
 ## Open Questions
-- What is the clan called, and how exactly are Haken and Varrik related?
+- What is the clan called, and how exactly are Hakon and Varrik related?
 - Why might Varrik's catalog have to be published through the church?
-- Who is August's character, and how are they tied to the driving NPCs?
+- How is Echo tied to the driving NPCs?
 - How does Gryv fit into the story?
 
 ## Table
