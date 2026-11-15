@@ -22,3 +22,6 @@ Sources: 2026-11-01_handwritten, 2026-11-01_dictation (consolidated into one not
 
 ## [2026-11-07] lint | Name fixes
 Renamed Haken → Hakon everywhere (raw notes, wiki, skill examples; page `Characters/PC/Hakon`). August's character is Echo: created `Characters/PC/Echo`; updated raw handwritten/dictation notes (at user's request), Characters, Overview, session note, index.
+
+## [2026-11-15] ingest | Session 1 (2026-11-15)
+Sources: 2026-11-15_handwritten, 2026-11-15_dictation. Created: Sessions/2026/2026-11-15, Characters/NPC/Gundrin Rockseeker, Quests/Escort the Wagon to Phandalin, Items/Guild Coin, Lore/Reborn. Updated: Echo (species Reborn), Gryv, Jasper, Varrik, Characters, Locations, Quests, Items, Factions, Lore, Overview, index. Names normalized to handwritten spellings: Gundrin (dictation "Gundren"/"Gudrun"), Gryv ("Griv"/"Griff"), Varrik ("Varric"), Pyrite ("Pirate"). Hakon not mentioned in the notes. Sildar named as Gundrin's partner by handwritten notes only; assumed to be the "partner" in the dictation.

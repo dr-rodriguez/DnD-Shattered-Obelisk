@@ -17,9 +17,13 @@ Tiefling druid played by Austin. How Gryv connects to the rest of the story is s
 
 ## Details
 - No ties to the other characters established yet ([[2026-11-01]]).
+- Was cooking out in the wild when he decided to join Echo and Jasper ([[2026-11-15]]).
+- Casts Speak with Animals and Mold Earth ([[2026-11-15]]).
 
 ## Timeline
 - **[[2026-11-01]]** — Session Zero: character introduced.
+- **[[2026-11-15]]** — Found cooking in the wild and joined the party. Used Mold Earth with Varrik to dig a dry moat, learned from the oxen and the bear what was coming, and tripped in the cave, alerting two goblins.
 
 ## Sources
 - [[2026-11-01]]
+- [[2026-11-15]]

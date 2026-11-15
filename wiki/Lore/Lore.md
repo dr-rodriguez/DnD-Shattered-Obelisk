@@ -8,3 +8,4 @@ History, deities, creatures, magic, mysteries, and syntheses filed from queries.
 
 ## Topics
 - [[Deities]] — Gods as they come up: Mystra.
+- [[Reborn]] — Echo's species: reanimated dead; no sleep, no darkvision.

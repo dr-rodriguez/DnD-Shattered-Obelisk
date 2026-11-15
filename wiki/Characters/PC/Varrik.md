@@ -21,8 +21,15 @@ Dwarf wizard played by David. Shares a clan with [[Hakon]], has some connection 
 - **Work:** needs jobs, or at least to get his works published. Reached out to the Church of Mystra; Jasper is the cleric organizing it, in a transactional, business relationship ([[2026-11-01]]).
 - **The catalog:** if Varrik publishes his catalog, it may have to go through the church, for reasons in his backstory not yet revealed to the party ([[2026-11-01]]).
 
+- **Gundrin:** knows [[Gundrin Rockseeker|Gundrin]], but not of the same clan ([[2026-11-15]]).
+- **Familiar:** Pyrite, a yellow canary ([[2026-11-15]]).
+- **Spells seen:** Mold Earth, Catapult, Mage Armor, Message ([[2026-11-15]]).
+- Recognized the [[Guild Coin]] as a mining guild membership coin; excited by the limestone ([[2026-11-15]]).
+
 ## Timeline
 - **[[2026-11-01]]** — Session Zero: character introduced; clan tie to Hakon and business tie to Jasper established.
+- **[[2026-11-15]]** — Overheard the party entering Neverwinter and joined them at the tavern because he knows Gundrin. Dug a dry moat with Gryv, launched rations at the bear with Catapult, shouted the goblin warning, and sent Pyrite to scout.
 
 ## Sources
 - [[2026-11-01]]
+- [[2026-11-15]]

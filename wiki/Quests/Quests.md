@@ -7,7 +7,7 @@ type: quest
 Hooks, jobs and plotlines, by status. Quests spanning several sessions get their own page.
 
 ## Active
-*No quests yet. Session one is expected to open with the party on the road ([[2026-11-01]]).*
+- [[Escort the Wagon to Phandalin]] — Gundrin's 10 gp wagon job; now also a search for Gundrin ([[2026-11-15]]).
 
 ## Character Goals
 Personal aims from backstories, not yet quests.
