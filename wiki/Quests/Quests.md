@@ -7,7 +7,7 @@ type: quest
 Hooks, jobs and plotlines, by status. Quests spanning several sessions get their own page.
 
 ## Active
-- [[Escort the Wagon to Phandalin]] — Gundrin's 10 gp wagon job; now also a search for Gundrin ([[2026-11-15]]).
+- [[Escort the Wagon to Phandalin]] — Gundren's 10 gp (each) wagon job; now also a search for Gundren ([[2026-11-15]]).
 
 ## Character Goals
 Personal aims from backstories, not yet quests.

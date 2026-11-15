@@ -6,6 +6,7 @@ Name files `YYYY-MM-DD_<type>.md`, dated by the **session** (not the day you wro
 
 - `2026/2026-11-01_handwritten.md` — transcription of photographed handwritten notes
 - `2026/2026-11-01_dictation.md` — post-session dictation
+- `2026/2026-11-15_recap.md` — written recap by another player (e.g. August)
 
 For handwritten notes, paste the photo(s) in chat and run `/transcribe 2026-11-01`. Claude writes the transcription and asks you to check the unclear spots. Photos aren't saved in the vault.
 

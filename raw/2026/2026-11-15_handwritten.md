@@ -18,10 +18,10 @@ Austin - Gryv - was cooking out in the wild, decided to join (druid)
 
 Mike - Jasper - had investigated wild magic surges related to Echo
 
-Gundrin - contact person, dwarf (NPC)
+Gundren - contact person, dwarf (NPC)
 - Echo knew them
 
-Varrik knows Gundrin, but not same clan
+Varrik knows Gundren, but not same clan
 
 **Driftwood Tavern in Neverwinter**
 
@@ -35,7 +35,7 @@ Found something ancient, could make him rich
 
 ## Page 2
 
-Instruction from Gundrin:
+Instruction from Gundren:
 - Take high road south; 2 days
 - Tribor trail, turn East *(Tribor trail underlined)*
 - Take road to Phandalin
@@ -43,9 +43,9 @@ Instruction from Gundrin:
 Barthin Provisions
 - → Elmira Barthin, will pay us
 
-Sildar - business partner of Gundrin Rockseeker
+Sildar - business partner of Gundren Rockseeker
 
-Mara Thenwood - stable keeper with Gundrin's cart, 2 oxen
+Mara Thenwood - stable keeper with Gundren's cart, 2 oxen
 
 We head out and Jasper immediately investigates - provisions, 3 kegs of ale, mining equipment,  rope, oil, ~150g value
 
@@ -83,7 +83,7 @@ Varrik recognizes as a guild coin - denotes membership
 - He doesn't recognize the guild
 
 Jasper speaks to the horses
-- Was carrying Gundrin and a human
+- Was carrying Gundren and a human
 - Goblins drag into 2 different directions
 - One is a smaller trail, the other towards the rest of the road
 
