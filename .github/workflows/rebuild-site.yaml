@@ -1,0 +1,16 @@
+name: Trigger site rebuild
+
+on:
+  push:
+    branches: [main]
+    paths: ["wiki/**"]
+  workflow_dispatch:
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch wiki-updated to obelisk
+        run: gh api repos/dr-rodriguez/obelisk/dispatches -f event_type=wiki-updated
+        env:
+          GH_TOKEN: ${{ secrets.QUARTZ_DISPATCH_TOKEN }}
