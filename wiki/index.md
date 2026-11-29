@@ -1,3 +1,7 @@
+---
+title: Shattered Obelisk
+---
+
 # Shattered Obelisk Wiki — Index
 
 *Phandelver and Below: The Shattered Obelisk*, run by Ron using D&D 5.5. The campaign at a glance, then a catalog of every page in the wiki. Updated on every ingest. See [[log]] for history.
