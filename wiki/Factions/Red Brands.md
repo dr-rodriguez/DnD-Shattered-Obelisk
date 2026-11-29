@@ -21,7 +21,7 @@ A crime syndicate around [[Phandalin]], wearing red capes or cloaks. They extort
 - Elmina Barthen says they have been trouble ([[2026-11-29]]).
 
 ## Timeline
-- **[[2026-11-29]]** — Two Red Brands pinned the smithy, demanding payment. Gryv killed one; Hakon incapacitated the other, whom Sildar took to Tresendar Manor. The party took their 2 red cloaks.
+- **[[2026-11-29]]** — Two Red Brands pinned the smithy, demanding payment. Gryv killed one; Hakon incapacitated the other, whom Sildar took to Townmaster's Hall. The party took their 2 red cloaks.
 
 ## Sources
 - [[2026-11-29]]

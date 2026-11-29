@@ -157,7 +157,7 @@ Echo hits them with Chill Touch
 tries to deceive
 Griv kills the other with Water Bullet
 Recommends capturing the other
-- Sildar suggests bringing them to Tresendar Manor
+- Sildar suggests bringing them to Townmaster's Hall
 
 Hakon incapacitates the other
 
@@ -188,3 +188,7 @@ Says Red Brand have been trouble
 
 As we're talking, a white light surrounds us and we are blinded and we feel cold
 - (its summer)
+
+## DM Corrections
+
+- Sildar took the Red Brand prisoner to Townmaster's Hall, not Tresendar Manor as first noted (correction from the DM, 2026-11-29).

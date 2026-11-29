@@ -18,14 +18,14 @@ Places the party has visited or heard of. Major locations have their own page; m
 | [[Wave Echo Cave]] | dungeon | | Mythical rich dwarven mine; Gundren believes he found it | [[2026-11-29]] |
 | Stonehill Inn | building | Phandalin | Toblin; 2 rooms at 1 gp each; the party's first night | [[2026-11-29]] |
 | Sleeping Giant | building | Phandalin | Rough inn the Red Brands frequent | [[2026-11-29]] |
-| Tresendar Manor | building | Phandalin | Where Sildar took the Red Brand prisoner | [[2026-11-29]] |
+| Tresendar Manor | building | Phandalin | On the map, east of the Sleeping Giant | [[2026-11-29]] |
 | Smithy | building | Phandalin | Next to Barthen's Provisions; harassed by the Red Brands | [[2026-11-29]] |
 | Cragmaw Castle | landmark | | Clarg's base, where the dwarves are to be taken; location unknown | [[2026-11-29]] |
 | Edermath Orchard | landmark | Phandalin | Retired Daran Edermath lives here; west side of town on the map | [[2026-11-29]] |
 | Old Owl Well | landmark | | East of Phandalin; weird magic place | [[2026-11-29]] |
 | Neverwinter Wood | region | | Far to the north of Phandalin | [[2026-11-29]] |
 | Shrine of Luck | building | Phandalin | On the map, by the Town Green | [[2026-11-29]] |
-| Townmaster's Hall | building | Phandalin | On the map | [[2026-11-29]] |
+| Townmaster's Hall | building | Phandalin | Where Sildar took the Red Brand prisoner; on the map by the Town Green | [[2026-11-29]] |
 | Lionshield Coster | building | Phandalin | On the map | [[2026-11-29]] |
 | Woodworker | building | Phandalin | On the map | [[2026-11-29]] |
 | Phandalin Miner's Exchange | building | Phandalin | On the map | [[2026-11-29]] |

@@ -38,9 +38,8 @@ raw/
 ## `wiki/` — Folder Structure
 ```
 wiki/
-  index.md                 # catalog of every page (read this first)
+  index.md                 # campaign overview + catalog of every page (read this first)
   log.md                   # append-only history of ingests, queries, lints
-  Overview.md              # the campaign at a glance: party, where we are, main threads
   Sessions/YYYY/YYYY-MM-DD.md
   Characters/Characters.md # roster of all PCs and NPCs (minor NPCs live only here)
   Characters/PC/<Name>.md
@@ -72,7 +71,7 @@ Every page in `wiki/` except `index.md` and `log.md` starts with YAML frontmatte
 | `quest` | `Quests/` | `status` (`active`/`completed`/`failed`/`abandoned`), `giver` |
 | `item` | `Items/` | `item-type`, `holder` |
 | `lore` | `Lore/` | none |
-| `reference` | `wiki/` root (e.g. `Overview.md`) | none |
+| `reference` | `wiki/` root (none yet) | none |
 
 - Hub pages carry their folder's `type` and no other properties.
 - Quote string values. Leave a property empty rather than guess. `[[links]]` in properties are fine (`holder: "[[Character Name]]"`).
@@ -104,14 +103,13 @@ tags:
 - Entity pages keep a dated `## Timeline` of bullets, oldest first: `- **[[2026-11-01]]** — Met the party at the Stonehill Inn.`
 
 ## Core Files
-- **`wiki/index.md`** — Content catalog: every wiki page, grouped by section, with a one-line summary. Sessions listed newest first. Update on every new page. Read it first when answering questions.
+- **`wiki/index.md`** — Campaign overview at the top (party, current location, active quests, big open questions, table logistics; refresh on each ingest), then the content catalog: every wiki page, grouped by section, with a one-line summary. Sessions listed newest first. Update on every new page. Read it first when answering questions.
 - **`wiki/log.md`** — Append-only, chronological. One heading per entry, so `grep "^## \[" wiki/log.md` lists history:
   ```
   ## [2026-11-02] ingest | Session 1 (2026-11-01)
   Sources: 2026-11-01_handwritten, 2026-11-01_dictation. Created: ... Updated: ...
   ```
   Kinds: `ingest`, `query`, `lint`, `schema` (changes to this file or the folder structure). Edit with the Edit tool so the file stays UTF-8.
-- **`wiki/Overview.md`** — Living summary: the party, current location, active quests, big open questions. Refresh on each ingest.
 
 ## Workflows
 0. **Transcribe** (`/transcribe`) — Transcribe photos of handwritten notes (pasted in chat, never saved to the vault) into a raw note, fixing common typos and flagging uncertain readings for the human to check. Written so a smaller model (Haiku/Sonnet) can run it.

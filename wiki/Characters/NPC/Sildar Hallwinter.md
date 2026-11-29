@@ -29,7 +29,7 @@ Human member of the [[Lords' Alliance]] and [[Gundren Rockseeker|Gundren]]'s com
 
 ## Timeline
 - **[[2026-11-15]]** — Named as Gundren's business partner.
-- **[[2026-11-29]]** — Found bound in the goblin cave and freed; saw at least 4 goblins and their taking of Gundren. Healed by Gryv and brought to Phandalin. Confirmed the street thugs were Red Brands and took the captured one to Tresendar Manor.
+- **[[2026-11-29]]** — Found bound in the goblin cave and freed; saw at least 4 goblins and their taking of Gundren. Healed by Gryv and brought to Phandalin. Confirmed the street thugs were Red Brands and took the captured one to Townmaster's Hall.
 
 ## Sources
 - [[2026-11-15]]

@@ -40,3 +40,9 @@ Added `wiki/Images/` (no hub, no frontmatter) for maps and handouts the human as
 
 ## [2026-11-29] ingest | Session 2 follow-up (user answers, Phandalin map)
 Per user: Gundren is far removed from the clan, so not counted as clan despite being Hakon's uncle; delivery paid 10 gp each (50 gp total); Echo holds the Green-Hilted Dagger, Jasper and Hakon carry 1 healing potion each, the rest is party inventory; Sildar's 500 gp is a bounty for taking out Clarg, separate from the rescue (Rescue Gundren giver cleared). Map labels added to Phandalin and Locations (Shrine of Luck, Townmaster's Hall, Lionshield Coster, Woodworker, Miner's Exchange, Alderleaf Farm, Miners' Trail; Edermath Orchard). Updated: session note, Hakon, Jasper, Echo, Gundren Rockseeker, Sildar Hallwinter, Clarg, Elmina Barthen, Green-Hilted Dagger, Rescue Gundren, Escort the Wagon to Phandalin, Quests, Items, Factions, Locations, Phandalin, Overview, index.
+
+## [2026-11-29] schema | Overview merged into index
+Merged `Overview.md` into `index.md`: campaign overview (party, where we are, active quests, open questions, table) now sits above the catalog; `Overview.md` deleted. Updated `CLAUDE.md` and the ingest, query and lint skills to match.
+
+## [2026-11-29] ingest | Session 2 correction (DM: Townmaster's Hall)
+Per the DM: Sildar took the Red Brand prisoner to Townmaster's Hall, not Tresendar Manor. Fixed in raw/2026/2026-11-29_handwritten and _dictation (at user's request, with a correction note in each) and in Sessions/2026/2026-11-29, Sildar Hallwinter, Red Brands, Locations, Phandalin, Quests, index. Tresendar Manor stays in Locations as a map label only.

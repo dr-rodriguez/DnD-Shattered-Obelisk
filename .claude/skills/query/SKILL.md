@@ -6,7 +6,7 @@ description: Answer questions about the Shattered Obelisk campaign (party member
 # Query
 
 ## 1. Search
-- Start with `wiki/index.md` and `wiki/Overview.md`, then the page that should own the answer (character, location, faction, quest, item or lore page, or a hub's table for minor entries).
+- Start with `wiki/index.md` (campaign overview plus catalog), then the page that should own the answer (character, location, faction, quest, item or lore page, or a hub's table for minor entries).
 - Use frontmatter to narrow: `type: character` + `character-type: "PC"` for the party, `status: "active"` for open quests, session `date:` for time spans.
 - For "when" and "what happened" questions, follow the entity's `## Timeline` into the session notes.
 - Search for aliases too: names may be spelled several ways (check `aliases:`).

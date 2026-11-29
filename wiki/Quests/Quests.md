@@ -8,7 +8,7 @@ Hooks, jobs and plotlines, by status. Quests spanning several sessions get their
 
 ## Active
 - [[Rescue Gundren]] — find Cragmaw Castle and free Gundren; Sildar's separate 500 gp bounty on Clarg ([[2026-11-29]]).
-- Red Brand trouble — Phandalin's extortionists; one prisoner at Tresendar Manor; they frequent the Sleeping Giant ([[2026-11-29]]).
+- Red Brand trouble — Phandalin's extortionists; one prisoner at Townmaster's Hall; they frequent the Sleeping Giant ([[2026-11-29]]).
 
 ## Character Goals
 Personal aims from backstories, not yet quests.

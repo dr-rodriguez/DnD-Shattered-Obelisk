@@ -20,7 +20,7 @@ A raw note may still carry `word[?]` / `[illegible]` markers and a Transcriber N
 
 ## 3. Read the sources
 - Read every raw file for the date in full.
-- Read `wiki/index.md`, `wiki/Overview.md` and the previous session note, so the new note picks up where the last left off and names stay consistent.
+- Read `wiki/index.md` and the previous session note, so the new note picks up where the last left off and names stay consistent.
 - **Reconcile the sources.** Handwritten is best for names, numbers and loot; dictation is best for motives and sequence. Combine them into one account. Where they disagree, keep both versions on the page and say which says what.
 - **Normalize names.** Dictation mishears proper nouns. Match each name to an existing page or alias. New names: use the handwritten spelling if there is one; you may correct an obvious misspelling of a name from the published adventure, but never add facts from it. Put the variant spellings in the page's `aliases`.
 - Fix mojibake in what you write (`â€™` → `'`, `â€œ`/`â€` → `"`, `â€”` → `—`). Never edit `raw/` beyond step 2.
@@ -65,9 +65,8 @@ tags:
 - [[YYYY-MM-DD]]
 ```
 
-## 6. Overview, index, log
-- `wiki/Overview.md`: refresh the party, current location, active quests and open questions.
-- `wiki/index.md`: add every new page with a one-line summary. Insert the session at the top of Sessions.
+## 6. Index, log
+- `wiki/index.md`: refresh the overview at the top (party, where we are, active quests, open questions, table), then add every new page to the catalog with a one-line summary. Insert the session at the top of Sessions.
 - `wiki/log.md`: append an entry: `## [today] ingest | Session N (YYYY-MM-DD)` followed by sources, pages created, pages updated, and any conflicts or uncertain names left for the user. Use the Edit tool.
 
 ## 7. Check and report

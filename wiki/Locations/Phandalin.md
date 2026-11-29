@@ -16,7 +16,7 @@ tags:
 Town at the end of the Triboar Trail, where Gundren's wagon was bound. The party arrived at night, delivered the cart to [[Elmina Barthen]], and clashed with the [[Red Brands]], who extort its shopkeepers ([[2026-11-29]]).
 
 ## Details
-- **Places:** Barthen's Provisions (Elmina Barthen; next door to the smithy); the Stonehill Inn (Toblin; rooms 1 gp each); the Sleeping Giant, a rough inn the Red Brands frequent; Tresendar Manor, where Sildar took the Red Brand prisoner; a northern gate ([[2026-11-29]]).
+- **Places:** Barthen's Provisions (Elmina Barthen; next door to the smithy); the Stonehill Inn (Toblin; rooms 1 gp each); the Sleeping Giant, a rough inn the Red Brands frequent; Townmaster's Hall, where Sildar took the Red Brand prisoner; a northern gate ([[2026-11-29]]).
 - **Nearby:** Daran Edermath's orchard; Neverwinter Wood far to the north; the Old Owl Well to the east ([[2026-11-29]]).
 - **Map** (handout, [[2026-11-29]]): the road from the Triboar Trail enters from the north past Barthen's Provisions and the Smithy; the Shrine of Luck and Town Green are at the center with the Stonehill Inn and Townmaster's Hall; Edermath Orchard is to the west; the Sleeping Giant is on the road east towards Tresendar Manor; the Lionshield Coster, Woodworker and Alderleaf Farm lie south; the Phandalin Miner's Exchange and the Miners' Trail are to the southwest.
 - **Trouble:** the Red Brands demand ever-rising payments from shopkeepers ([[2026-11-29]]).
