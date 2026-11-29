@@ -7,13 +7,16 @@ type: quest
 Hooks, jobs and plotlines, by status. Quests spanning several sessions get their own page.
 
 ## Active
-- [[Escort the Wagon to Phandalin]] — Gundren's 10 gp (each) wagon job; now also a search for Gundren ([[2026-11-15]]).
+- [[Rescue Gundren]] — find Cragmaw Castle and free Gundren; Sildar's separate 500 gp bounty on Clarg ([[2026-11-29]]).
+- Red Brand trouble — Phandalin's extortionists; one prisoner at Tresendar Manor; they frequent the Sleeping Giant ([[2026-11-29]]).
 
 ## Character Goals
 Personal aims from backstories, not yet quests.
-- [[Hakon]] — find artifacts; meet an uncle ([[2026-11-01]]).
+- [[Hakon]] — find artifacts; meet an uncle ([[2026-11-01]]); the uncle is Gundren, now captured ([[2026-11-29]]).
 - [[Varrik]] — get work and publish his catalog, through the [[Church of Mystra]] ([[2026-11-01]]).
+- [[Varrik]] — find his apprentice San ([[2026-11-29]]).
 
 ## Completed
+- [[Escort the Wagon to Phandalin]] — cart delivered to Elmina Barthen for 10 gp each ([[2026-11-29]]).
 
 ## Failed / Abandoned

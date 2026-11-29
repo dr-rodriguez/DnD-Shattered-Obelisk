@@ -24,7 +24,9 @@ Wild magic sorcerer played by August. Likely has a connection to some of the dri
 ## Timeline
 - **[[2026-11-01]]** — Session Zero: character introduced.
 - **[[2026-11-15]]** — Received word of [[Gundren Rockseeker|Gundren]]'s contract and met Jasper and Gryv on the road. Kept watch all night, cast Light at the bear and threw rations to disengage, found the map scroll and the [[Guild Coin]].
+- **[[2026-11-29]]** — Walked into the goblin cave's tide pool to fish out a bag (3 gp and a potion), put Light on Pyrite's hat, and was too smelly for the inn: an outdoor bath behind Jasper's illusory curtain. Tried to deceive the [[Red Brands]] and hit them with Chill Touch; reached level 2. Holds the [[Green-Hilted Dagger]].
 
 ## Sources
 - [[2026-11-01]]
 - [[2026-11-15]]
+- [[2026-11-29]]

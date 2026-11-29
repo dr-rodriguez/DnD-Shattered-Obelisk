@@ -28,8 +28,10 @@ Gnome rogue played by Mike, who will become a cleric of the [[Church of Mystra]]
 
 ## Timeline
 - **[[2026-11-01]]** — Session Zero: character introduced; business tie to Varrik established.
-- **[[2026-11-15]]** — Inspected the wagon cargo, spotted the goblins on the Tribor Trail and Messaged Varrik, learned from a horse that it had carried Gundren and a human, and scouted into the cave.
+- **[[2026-11-15]]** — Inspected the wagon cargo, spotted the goblins on the Triboar Trail and Messaged Varrik, learned from a horse that it had carried Gundren and a human, and scouted into the cave.
+- **[[2026-11-29]]** — Scouted the [[Goblin Cave|goblin cave]], shot the goblin guarding [[Sildar Hallwinter|Sildar]], took a quiver, found the throne-room note and a box of coins, potions and a jade frog, and climbed down to the empty animal pen. Cast an illusory curtain for Echo's bath, spotted the [[Red Brands]], upgraded his armor; reached level 2. Carries 1 healing potion.
 
 ## Sources
 - [[2026-11-01]]
 - [[2026-11-15]]
+- [[2026-11-29]]

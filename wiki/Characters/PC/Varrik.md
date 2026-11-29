@@ -27,11 +27,15 @@ Dwarf wizard played by David. Shares a clan with [[Hakon]], has some connection 
 - **Familiar:** Pyrite, a yellow canary ([[2026-11-15]]).
 - **Spells seen:** Mold Earth, Catapult, Mage Armor, Message ([[2026-11-15]]).
 - Recognized the [[Guild Coin]] as a mining guild membership coin; excited by the limestone ([[2026-11-15]]).
+- **Apprentice:** San, whom Varrik is looking for; Elmina knew nothing, and it may be a year or more since San was in Phandalin ([[2026-11-29]]).
+- **Spells seen:** Identify, Comprehend Languages (new at level 2) ([[2026-11-29]]).
 
 ## Timeline
 - **[[2026-11-01]]** — Session Zero: character introduced; clan tie to Hakon and business tie to Jasper established.
 - **[[2026-11-15]]** — Overheard the party entering Neverwinter and joined them at the tavern because he knows Gundren. Dug a dry moat with Gryv, launched rations at the bear with Catapult, shouted the goblin warning, and sent Pyrite to scout.
+- **[[2026-11-29]]** — Investigated the goblins' tide pool. Cast **Identify** on the [[Green-Hilted Dagger]] (psionic magic) and, at level 2, the new spell **Comprehend Languages** to read the goblin note to Glor. Asked [[Elmina Barthen|Elmina]] about his apprentice San, without luck.
 
 ## Sources
 - [[2026-11-01]]
 - [[2026-11-15]]
+- [[2026-11-29]]

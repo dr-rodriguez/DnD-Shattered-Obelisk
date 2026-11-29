@@ -31,7 +31,7 @@ raw/
   | `dictation` | Spoken recap recorded after the session, cleaned up by the `dictate` skill | Narrative and reflective: best for why things happened, relationships and intentions. Keeps the speaker's hedges ("probably", "we shall see"), so it separates settled facts from plans. Names already matched to other notes; doubtful ones marked `Name[?]`. |
 
 - A session can have several raw files (one per type). Together they produce **one** wiki session note. If two files of the same type exist for a date, suffix them: `_handwritten-2.md`.
-- **Photos never go in the vault.** The human pastes them in chat; the `transcribe` skill writes `YYYY-MM-DD_handwritten.md` from them (common typos fixed, names kept as written) and asks the human to check it. Likewise the `dictate` skill writes `YYYY-MM-DD_dictation.md` from a dictation pasted in chat. These are the only times you write in `raw/`.
+- **Photos of notes never go in the vault.** (Maps and handouts from the table are the exception: see `wiki/Images/`.) The human pastes them in chat; the `transcribe` skill writes `YYYY-MM-DD_handwritten.md` from them (common typos fixed, names kept as written) and asks the human to check it. Likewise the `dictate` skill writes `YYYY-MM-DD_dictation.md` from a dictation pasted in chat. These are the only times you write in `raw/`.
 - Raw notes may carry frontmatter (`date`, `session`, `type`, `pages`). Sessions are identified by date; `session` is the number (0 for Session Zero).
 - When sources conflict: handwritten wins on spelling of names and on numbers, unless the dictation explicitly corrects it. Note the disagreement in the session note; record alternate spellings as `aliases`.
 
@@ -55,8 +55,10 @@ wiki/
   Items/<Item>.md
   Lore/Lore.md             # hub; history, deities, creatures, magic, mysteries
   Lore/<Topic>.md
+  Images/<Name>.jpg         # maps and handouts from the table (no hub, no frontmatter)
 ```
-- Every folder has a hub page named after it. Entities get their own page once they matter (appear in 2+ sessions, or are clearly important); until then they're a row in the hub.
+- **`Images/`** holds maps and handouts the human asks to keep, named descriptively in Title Case (`Phandalin Map.jpg`). Embed them on the session note where they were received (`![[Phandalin Map.jpg]]`, listed under Sources as a handout) and on the page they depict. Their labels may be used as facts, cited to that session. Never photos of notes.
+- Every folder except `Images/` has a hub page named after it. Entities get their own page once they matter (appear in 2+ sessions, or are clearly important); until then they're a row in the hub.
 - **Grow the structure as the campaign needs it.** If a new category emerges (e.g. `Ships/`, `Bestiary/`, `Relationships/`), create the folder and hub, add a `type` to the table below, add it to `index.md` and to `lint_wiki.py` (`TYPES_BY_FOLDER`), and log the change.
 ## Note Types and Properties
 Every page in `wiki/` except `index.md` and `log.md` starts with YAML frontmatter. `type` comes first, then the type's properties, then `aliases` / `tags`.
