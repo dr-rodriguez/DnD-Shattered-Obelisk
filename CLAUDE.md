@@ -60,7 +60,7 @@ wiki/
 - Every folder except `Images/` has a hub page named after it. Entities get their own page once they matter (appear in 2+ sessions, or are clearly important); until then they're a row in the hub.
 - **Grow the structure as the campaign needs it.** If a new category emerges (e.g. `Ships/`, `Bestiary/`, `Relationships/`), create the folder and hub, add a `type` to the table below, add it to `index.md` and to `lint_wiki.py` (`TYPES_BY_FOLDER`), and log the change.
 ## Note Types and Properties
-Every page in `wiki/` except `index.md` and `log.md` starts with YAML frontmatter. `type` comes first, then the type's properties, then `aliases` / `tags`.
+Every page in `wiki/` except `index.md` and `log.md` starts with YAML frontmatter. (`index.md` keeps only `title: Shattered Obelisk`, which sets the site homepage title / browser tab; preserve it.) `type` comes first, then the type's properties, then `aliases` / `tags`.
 
 | `type` | Folder | Properties |
 | --- | --- | --- |
