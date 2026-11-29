@@ -1,6 +1,6 @@
 # raw/
 
-Your session notes go here, one folder per year. Claude reads these but never edits them.
+Your session notes go here, one folder per year. Claude reads these and edits them only to fix the spelling of names (so every note agrees) or to apply a correction you ask for.
 
 Name files `YYYY-MM-DD_<type>.md`, dated by the **session** (not the day you wrote them):
 

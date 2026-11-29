@@ -46,3 +46,12 @@ Merged `Overview.md` into `index.md`: campaign overview (party, where we are, ac
 
 ## [2026-11-29] ingest | Session 2 correction (DM: Townmaster's Hall)
 Per the DM: Sildar took the Red Brand prisoner to Townmaster's Hall, not Tresendar Manor. Fixed in raw/2026/2026-11-29_handwritten and _dictation (at user's request, with a correction note in each) and in Sessions/2026/2026-11-29, Sildar Hallwinter, Red Brands, Locations, Phandalin, Quests, index. Tresendar Manor stays in Locations as a map label only.
+
+## [2026-11-29] ingest | Spellings fixed at the source
+Per user: misspellings are now fixed in `raw/` instead of called out in the wiki. Raw: 2026-11-15_handwritten and _dictation (Tribor → Triboar, Barthin Provisions → Barthen's Provisions, Elmira Barthin → Elmina Barthen); 2026-11-29_handwritten (Griv → Gryv, Derrin → Daran). Wiki: removed the spelling-correction note from Sessions/2026/2026-11-29, the "Spelling" detail and "Elmira Barthin" alias from Elmina Barthen, and the "Derrin" note from Characters. The dictate skill's own cleanup record in 2026-11-15_dictation still lists the misheard names it fixed.
+
+## [2026-11-29] schema | Name spellings fixed in raw
+Misspelled names are now fixed in the raw files themselves, not called out in the wiki or kept as `aliases`; `aliases` hold only genuine other names. Corrections the human asks for (e.g. from the DM) may also be applied to raw, with a short note at the end of the file. Updated `CLAUDE.md`, `raw/README.md`, and the ingest and lint skills.
+
+## [2026-11-29] schema | Character art in wiki/Images
+Added `Images/Varrik Miniature.jpg` (the user's image of Varrik's miniature), embedded at the top of Characters/PC/Varrik. `CLAUDE.md` now allows character art in `wiki/Images/`, embedded on the character's page and not used as a source of facts.

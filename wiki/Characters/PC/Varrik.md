@@ -14,6 +14,8 @@ tags:
 
 # Varrik
 
+![[Varrik Miniature.jpg|300]]
+
 Dwarf wizard played by David. Shares a clan with [[Hakon]], has some connection to [[Deities#Mystra|Mystra]], and is working with [[Jasper]] and the [[Church of Mystra]] to get his works published, for backstory reasons not yet revealed to the party ([[2026-11-01]]).
 
 ## Details

@@ -28,7 +28,7 @@ We ungag the human and give him water
 He had seen at least 4 goblins
 We bury the goblin and help Sildar out the cave
 
-Jasper, Griv, Echo go through a bridge. Hakon and Varrik go below.
+Jasper, Gryv, Echo go through a bridge. Hakon and Varrik go below.
 
 ## Page 2
 
@@ -87,7 +87,7 @@ Clarg - possibly bugbear leader of crime syndicate of goblins
 Red Brands - another group of crime syndicate Sildar was investigating
 
 We head back to the cart/horses around 6pm
-Griv heals Sildar
+Gryv heals Sildar
 
 We continue the Triboar Trail
 
@@ -143,7 +143,7 @@ Varrik uses Comprehend Languages
 
 ## Page 7
 
-Derrin Edermath, retired in orchard
+Daran Edermath, retired in orchard
 May know where Cragmaw Castle might be
 
 Men with red capes pinning someone demanding payment
@@ -155,7 +155,7 @@ They say we don't want to mess with Glasstaff
 
 Echo hits them with Chill Touch
 tries to deceive
-Griv kills the other with Water Bullet
+Gryv kills the other with Water Bullet
 Recommends capturing the other
 - Sildar suggests bringing them to Townmaster's Hall
 

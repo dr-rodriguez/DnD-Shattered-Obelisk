@@ -33,7 +33,7 @@ GM: Ron.
 | Nundro Rockseeker | — | Gundren's brother; helped find the mine; may be in or near Phandalin | unknown | [[2026-11-29]] |
 | Glor | — | Recipient of Clarg's note: take the dwarves and belongings to Cragmaw Castle, bring wolves | unknown | [[2026-11-29]] |
 | Toblin | Stonehill Inn, Phandalin | Checked rooms for the party | alive | [[2026-11-29]] |
-| Daran Edermath | — | Retired, in an orchard near Phandalin; may know where Cragmaw Castle is (handwritten "Derrin") | unknown | [[2026-11-29]] |
+| Daran Edermath | — | Retired, in an orchard near Phandalin; may know where Cragmaw Castle is | unknown | [[2026-11-29]] |
 | Glasstaff | — | The Red Brands warned the party not to mess with Glasstaff | unknown | [[2026-11-29]] |
 | Smithy | Phandalin | Shopkeep harassed by the Red Brands; bought the party's junk | alive | [[2026-11-29]] |
 | San | — | Varrik's apprentice; Elmina knows nothing; may have been in Phandalin a year or more ago | unknown | [[2026-11-29]] |

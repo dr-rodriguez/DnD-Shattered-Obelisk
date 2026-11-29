@@ -37,11 +37,11 @@ Found something ancient, could make him rich
 
 Instruction from Gundren:
 - Take high road south; 2 days
-- Tribor trail, turn East *(Tribor trail underlined)*
+- Triboar trail, turn East *(Triboar trail underlined)*
 - Take road to Phandalin
 
-Barthin Provisions
-- → Elmira Barthin, will pay us
+Barthen's Provisions
+- → Elmina Barthen, will pay us
 
 Sildar - business partner of Gundren Rockseeker
 
@@ -63,7 +63,7 @@ Echo casts Light, we think it may be animals
 
 It slashes at Echo, who throws some rations. Varrik uses Catapult to launch the rations deeper. The bear goes after it, combat over.
 
-We reach Tribor trail, more wooded area
+We reach Triboar trail, more wooded area
 
 We spot some horses in the road
 

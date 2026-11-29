@@ -3,7 +3,7 @@
 This vault is an LLM Wiki (after Karpathy's pattern): a persistent, compounding knowledge base for our D&D campaign *Phandelver and Below: The Shattered Obelisk*. The human curates raw session notes; you (the LLM) compile them into an interlinked wiki and keep it current. Knowledge is compiled once at ingest time, not re-derived from raw notes at every question.
 
 Three layers:
-1. **`raw/`** — human-written source notes. Immutable. Read them, never edit them (one exception: writing and correcting a photo transcription, see below).
+1. **`raw/`** — human-written source notes. Immutable. Read them; edit them only for the exceptions below (writing transcriptions and dictations, fixing name spellings, and corrections the human asks for).
 2. **`wiki/`** — LLM-owned markdown pages. You create, update and cross-link these.
 3. **This file** — the schema: structure, conventions, workflows. The human and you refine it over time.
 
@@ -12,7 +12,7 @@ Workflows live in skills: `.claude/skills/transcribe`, `.claude/skills/dictate`,
 ## Ground Rules
 - **The notes are the canon.** Write only what the raw notes say. Never fill gaps from the published adventure: it would spoil the campaign, and our table diverges from the book. The one allowed use of module knowledge is fixing the *spelling* of a proper noun that the notes already mention (e.g. dictation's "Fan Dalin" → Phandalin).
 - **Say when you're unsure.** If notes are ambiguous or disagree, say so on the page ("the notes call him 'the dwarf merchant'", "handwritten says 3 goblins, dictation says 4") rather than guessing.
-- **Never edit `raw/`.** Fixes go in the wiki.
+- **Edit `raw/` only to:** fix the spelling of a name (so every note spells it the same way), or apply a correction the human asks for (e.g. a DM correction; add a short note at the end of the file saying what changed). Every other fix goes in the wiki.
 - **Whose notes:** the notes are written by David, who plays **Varrik**. "I", "me" and "my character" in raw notes mean Varrik's player.
 
 ## `raw/` — Source Notes
@@ -31,9 +31,9 @@ raw/
   | `dictation` | Spoken recap recorded after the session, cleaned up by the `dictate` skill | Narrative and reflective: best for why things happened, relationships and intentions. Keeps the speaker's hedges ("probably", "we shall see"), so it separates settled facts from plans. Names already matched to other notes; doubtful ones marked `Name[?]`. |
 
 - A session can have several raw files (one per type). Together they produce **one** wiki session note. If two files of the same type exist for a date, suffix them: `_handwritten-2.md`.
-- **Photos of notes never go in the vault.** (Maps and handouts from the table are the exception: see `wiki/Images/`.) The human pastes them in chat; the `transcribe` skill writes `YYYY-MM-DD_handwritten.md` from them (common typos fixed, names kept as written) and asks the human to check it. Likewise the `dictate` skill writes `YYYY-MM-DD_dictation.md` from a dictation pasted in chat. These are the only times you write in `raw/`.
+- **Photos of notes never go in the vault.** (Maps, handouts and character art are the exception: see `wiki/Images/`.) The human pastes them in chat; the `transcribe` skill writes `YYYY-MM-DD_handwritten.md` from them (common typos fixed, names kept as written) and asks the human to check it. Likewise the `dictate` skill writes `YYYY-MM-DD_dictation.md` from a dictation pasted in chat. Beyond these, you write in `raw/` only to fix name spellings and apply corrections the human asks for (see Ground Rules).
 - Raw notes may carry frontmatter (`date`, `session`, `type`, `pages`). Sessions are identified by date; `session` is the number (0 for Session Zero).
-- When sources conflict: handwritten wins on spelling of names and on numbers, unless the dictation explicitly corrects it. Note the disagreement in the session note; record alternate spellings as `aliases`.
+- When sources conflict: handwritten wins on spelling of names and on numbers, unless the dictation explicitly corrects it. **Misspelled names are fixed in the raw files themselves** (every raw file that uses the wrong spelling, earlier sessions included), not called out in the wiki: no "corrected from" notes, no misspellings in `aliases`. `aliases` hold genuine other names only (nicknames, titles, full names). Disagreements about *what happened* (numbers, events) are still noted in the session note.
 
 ## `wiki/` — Folder Structure
 ```
@@ -54,9 +54,9 @@ wiki/
   Items/<Item>.md
   Lore/Lore.md             # hub; history, deities, creatures, magic, mysteries
   Lore/<Topic>.md
-  Images/<Name>.jpg         # maps and handouts from the table (no hub, no frontmatter)
+  Images/<Name>.jpg         # maps, handouts and character art (no hub, no frontmatter)
 ```
-- **`Images/`** holds maps and handouts the human asks to keep, named descriptively in Title Case (`Phandalin Map.jpg`). Embed them on the session note where they were received (`![[Phandalin Map.jpg]]`, listed under Sources as a handout) and on the page they depict. Their labels may be used as facts, cited to that session. Never photos of notes.
+- **`Images/`** holds maps and handouts the human asks to keep, named descriptively in Title Case (`Phandalin Map.jpg`). Embed them on the session note where they were received (`![[Phandalin Map.jpg]]`, listed under Sources as a handout) and on the page they depict. Their labels may be used as facts, cited to that session. Character art (portraits, miniatures, e.g. `Varrik Miniature.jpg`) is embedded at the top of that character's page, under the heading (`![[Varrik Miniature.jpg|300]]`); it isn't tied to a session and isn't a source of facts. Never photos of notes.
 - Every folder except `Images/` has a hub page named after it. Entities get their own page once they matter (appear in 2+ sessions, or are clearly important); until then they're a row in the hub.
 - **Grow the structure as the campaign needs it.** If a new category emerges (e.g. `Ships/`, `Bestiary/`, `Relationships/`), create the folder and hub, add a `type` to the table below, add it to `index.md` and to `lint_wiki.py` (`TYPES_BY_FOLDER`), and log the change.
 ## Note Types and Properties

@@ -24,7 +24,7 @@ Scope it: by default, sessions ingested since the last `lint` entry in `wiki/log
 - **Accuracy:** spot-check claims against the raw notes.
 - **Contradictions:** the same fact stated differently on two pages (names, who did what, alive/dead, who holds an item).
 - **Stale claims:** the index overview, hub rows, quest status or properties (`status`, `holder`) that later sessions overtook.
-- **Name drift:** one entity under two spellings (common with dictation). Merge into one page, keep the variant in `aliases`, fix links.
+- **Name drift:** one entity under two spellings (common with dictation). Merge into one page, fix links, and fix the spelling in the raw files that use the variant (no misspelling in `aliases`).
 - **Promotion:** minor hub rows that now appear in 2+ sessions and deserve their own page.
 - **Structure:** timelines out of date order, unsorted `## Sources`, a category growing large enough to deserve its own folder.
 - **Questions:** open mysteries worth asking the DM or watching for next session.

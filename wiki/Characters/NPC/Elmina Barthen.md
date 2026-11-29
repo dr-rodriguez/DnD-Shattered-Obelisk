@@ -8,7 +8,6 @@ player:
 status: "alive"
 aliases:
   - "Elmina"
-  - "Elmira Barthin"
 tags:
   - ElminaBarthen
   - Phandalin
@@ -19,7 +18,6 @@ tags:
 Runs Barthen's Provisions in [[Phandalin]], where Gundren's wagon was to be delivered. She took the cart and paid the party ([[2026-11-29]]).
 
 ## Details
-- **Spelling:** written "Elmira Barthin" in [[2026-11-15]]; corrected to Elmina Barthen ([[2026-11-29]]).
 - **Knowledge:** hasn't seen Gundren or his brothers; knows nothing of Varrik's apprentice San; says the [[Red Brands]] have been trouble; told the party about the Neverwinter Wood to the north and the Old Owl Well to the east ([[2026-11-29]]).
 
 ## Timeline

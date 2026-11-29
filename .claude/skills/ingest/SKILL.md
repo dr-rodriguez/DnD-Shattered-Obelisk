@@ -22,8 +22,8 @@ A raw note may still carry `word[?]` / `[illegible]` markers and a Transcriber N
 - Read every raw file for the date in full.
 - Read `wiki/index.md` and the previous session note, so the new note picks up where the last left off and names stay consistent.
 - **Reconcile the sources.** Handwritten is best for names, numbers and loot; dictation is best for motives and sequence. Combine them into one account. Where they disagree, keep both versions on the page and say which says what.
-- **Normalize names.** Dictation mishears proper nouns. Match each name to an existing page or alias. New names: use the handwritten spelling if there is one; you may correct an obvious misspelling of a name from the published adventure, but never add facts from it. Put the variant spellings in the page's `aliases`.
-- Fix mojibake in what you write (`â€™` → `'`, `â€œ`/`â€` → `"`, `â€”` → `—`). Never edit `raw/` beyond step 2.
+- **Normalize names.** Dictation mishears proper nouns. Match each name to an existing page or alias. New names: use the handwritten spelling if there is one; you may correct an obvious misspelling of a name from the published adventure, but never add facts from it. **Fix misspelled names in `raw/` itself**, in every raw file that uses them (earlier sessions too), so all notes agree. Don't write "corrected from" notes in the wiki or put misspellings in `aliases`; `aliases` are for genuine other names (nicknames, titles, full names). List the spelling fixes in the log entry.
+- Fix mojibake in what you write (`â€™` → `'`, `â€œ`/`â€` → `"`, `â€”` → `—`). Never edit `raw/` beyond step 2 and name-spelling fixes.
 - If the notes correct an earlier session, fix that session note too and say so (see template).
 
 ## 4. Write the session note
