@@ -25,7 +25,9 @@ Town at the end of the Triboar Trail, where Gundren's wagon was bound. The party
 ## Timeline
 - **[[2026-11-15]]** — Named as the wagon's destination; Gundren rode ahead on an urgent matter here.
 - **[[2026-11-29]]** — Party arrived about 10 p.m., stayed at the Stonehill Inn, fought Red Brands in the street, delivered the cart; a white light struck while they talked with Elmina.
+- **[[2026-12-13]]** — The party returned from [[Hearthglow]] to Barthen's Provisions at the exact moment they left; Hakon had been left behind here.
 
 ## Sources
 - [[2026-11-15]]
 - [[2026-11-29]]
+- [[2026-12-13]]

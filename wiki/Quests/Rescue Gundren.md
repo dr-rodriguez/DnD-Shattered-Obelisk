@@ -20,9 +20,12 @@ Goblins took [[Gundren Rockseeker|Gundren]], [[Hakon]]'s uncle. A goblin note sa
 - **Motive:** the party's own; Gundren is Hakon's uncle and their employer. No one gave it as a job ([[2026-11-29]]).
 - **Clarg bounty:** Sildar's 500 gp is for taking out Clarg, not for the rescue ([[2026-11-29]]).
 - Gundren's brothers Tharden and Nundro may be in or near Phandalin; Elmina hasn't seen them ([[2026-11-29]]).
+- **Vision:** [[Astrid's Globe]] showed Gundren in a stone cell, a bugbear (Clarg?) slapping him for information he refuses to give ([[2026-12-13]]).
 
 ## Timeline
 - **[[2026-11-29]]** — Sildar saw Gundren taken; the note to Glor read; bounty offered.
+- **[[2026-12-13]]** — Vision of Gundren held and interrogated by a bugbear.
 
 ## Sources
 - [[2026-11-29]]
+- [[2026-12-13]]

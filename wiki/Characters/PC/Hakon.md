@@ -26,7 +26,9 @@ Dwarf fighter played by Kye. In line to take over the clan Hakon shares with [[V
 ## Timeline
 - **[[2026-11-01]]** — Session Zero: character introduced; clan tie to Varrik established.
 - **[[2026-11-29]]** — Joined the party late at the [[Goblin Cave|goblin cave]], sent by his uncle Gundren. Killed the goblin guarding [[Sildar Hallwinter|Sildar]], found a hidden pen and a bag with stonecunning, kept the [[Guild Coin]], tried to shove a [[Red Brands|Red Brand]] and incapacitated another; upgraded his armor; reached level 2. Carries 1 healing potion.
+- **[[2026-12-13]]** — Absent (Kye couldn't join). In-story, he was too far from the magic when the white light struck and was left behind in [[Phandalin]] while the others went to [[Hearthglow]]; they returned at the moment they left.
 
 ## Sources
 - [[2026-11-01]]
 - [[2026-11-29]]
+- [[2026-12-13]]

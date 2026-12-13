@@ -15,6 +15,7 @@ tags:
   - Varrik
   - Phandalin
   - Hakon
+  - Clarg
 ---
 
 # Gundren Rockseeker
@@ -31,11 +32,14 @@ Dwarf NPC and the party's contact, who hired them in Neverwinter to escort his w
 - **Family:** uncle of [[Hakon]], but far removed from Hakon and Varrik's clan, so not considered part of it; has 2 brothers, Tharden and Nundro Rockseeker, who helped find the mine and may be in or near Phandalin ([[2026-11-29]]).
 - **The find:** believes he found [[Wave Echo Cave]], a mythical, rich dwarven mine ([[2026-11-29]]).
 - **Captured:** taken by goblins (Sildar saw it); "Dwarf important to Clarg"; likely taken to Cragmaw Castle ([[2026-11-29]]).
+- **Vision:** seen through [[Astrid's Globe]] in a stone cell, refusing a bugbear's questions and being slapped ([[2026-12-13]]).
 
 ## Timeline
 - **[[2026-11-15]]** — Hired the party at the Driftwood Tavern in Neverwinter to escort a wagon to Phandalin for 10 gp each, and gave directions. Later, Jasper learned from a horse that it had been carrying Gundren and a human, and goblin drag trails led in two directions ([[Escort the Wagon to Phandalin]]).
 - **[[2026-11-29]]** — Learned to be [[Hakon]]'s uncle. [[Sildar Hallwinter|Sildar]] saw the goblins take him; a goblin note says the dwarves and belongings are to go to Cragmaw Castle on King [[Clarg]]'s orders. Believed to have found [[Wave Echo Cave]] with his brothers. Elmina hasn't seen him ([[Rescue Gundren]]).
+- **[[2026-12-13]]** — Seen in a vision from Astrid's Globe: in a stone cell, a bugbear showing him something and slapping him for information; Gundren shook his head. No sound. The handwritten notes wonder if the bugbear is [[Clarg]].
 
 ## Sources
 - [[2026-11-15]]
 - [[2026-11-29]]
+- [[2026-12-13]]

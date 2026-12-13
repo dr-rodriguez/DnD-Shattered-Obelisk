@@ -19,3 +19,10 @@ Magic items, artifacts and notable loot.
 | Red Brand cloaks (2) | Clothing | Party inventory | Nice red cloaks; clasp shows lowest Red Brand rank | [[2026-11-29]] |
 | Clarg's note to Glor | Document | Party inventory | In Goblin; found by the throne in the goblin cave; read with Comprehend Languages | [[2026-11-29]] |
 | Map of Phandalin | Map | Party inventory | Handout; see [[Phandalin]] | [[2026-11-29]] |
+| [[Astrid's Globe]] | Magic device | | Very large; stays in Astrid's workshop; ringed globe; divination; star key; showed Gundren | [[2026-12-13]] |
+| Astrid's brooch | Jewelry | [[Echo]] | Passed down to Mildred's grandmother; worn to get a decent reception from Bjorn | [[2026-12-13]] |
+| Elsie's wooden star | Ornament | [[Bjorn]] | Elsie meant it for Father Winter; Echo carried it under Light, then gave it to Bjorn; same shape as the globe's keyhole | [[2026-12-13]] |
+| Elsie's letter | Document | [[Bjorn]] | Wishing Bjorn a nice Christmas; Echo gave it to him | [[2026-12-13]] |
+| Healing potion (elder's) | Potion | [[Varrik]] | From Hearthglow's skeptical elder | [[2026-12-13]] |
+| Healing cookies | Consumable | Each party member | From Father Winter; 1 each; counts as a healing potion | [[2026-12-13]] |
+| Warm clothing | Gear | Party | From the townsfolk of Hearthglow | [[2026-12-13]] |

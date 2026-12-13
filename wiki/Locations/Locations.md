@@ -32,3 +32,7 @@ Places the party has visited or heard of. Major locations have their own page; m
 | Alderleaf Farm | landmark | Phandalin | On the map | [[2026-11-29]] |
 | Miners' Trail | landmark | Phandalin | Leaves town to the southwest on the map | [[2026-11-29]] |
 | Sword Coast | region | | Protected by the Lords' Alliance | [[2026-11-29]] |
+| Icewind Dale | region | | Snowy region; Hearthglow is here | [[2026-12-13]] |
+| [[Hearthglow]] | settlement | Icewind Dale | Village where Father Winter brought the party on Christmas Eve | [[2026-12-13]] |
+| Giants' castle | building | Icewind Dale | Bjorn and Astrid's home, ~2 hours from Hearthglow; 35 ft door, 3 ft steps, a standard-size door; the party entered by a broken window; the star on top; Astrid's workshop | [[2026-12-13]] |
+| Icy patch | landmark | Icewind Dale | ~60 ft of ice on the castle path, mountain face on one side; ice mephits attacked; a yeti was heard | [[2026-12-13]] |

@@ -55,3 +55,12 @@ Misspelled names are now fixed in the raw files themselves, not called out in th
 
 ## [2026-11-29] schema | Character art in wiki/Images
 Added `Images/Varrik Miniature.jpg` (the user's image of Varrik's miniature), embedded at the top of Characters/PC/Varrik. `CLAUDE.md` now allows character art in `wiki/Images/`, embedded on the character's page and not used as a source of facts.
+
+## [2026-12-13] ingest | Session 3 (2026-12-13)
+Sources: 2026-12-13_handwritten, 2026-12-13_dictation. Created: Sessions/2026/2026-12-13, Locations/Hearthglow, Characters/NPC/{Bjorn, Astrid, Father Winter}, Items/Astrid's Globe. Updated: Echo, Gryv, Hakon (absent; left in Phandalin), Jasper, Varrik (24 HP), Gundren Rockseeker, Clarg, Rescue Gundren, Phandalin, Characters (Tar, Clara, Mara, Mildred, Harold, skeptical elder, Elsie, frozen couple), Locations (Icewind Dale, giants' castle, icy patch), Items, Quests (a star for Hearthglow, completed), Lore (creatures met: ice mephits, yeti), index. Dictation review applied before ingest (Tar = Tactical Attack Rat, three vanished townsfolk, Echo found the window). Left open: "→ Clarg?" for the bugbear in the vision; Harold named only in the dictation; the globe's holder not stated; "the shop" they returned to assumed to be where the light struck.
+
+## [2026-12-13] ingest | Session 3 follow-up (wooden star)
+Per user: Elsie's wooden star also went to Bjorn; Echo didn't keep it. Updated: Sessions/2026/2026-12-13, Items, Echo, Bjorn.
+
+## [2026-12-13] ingest | Session 3 follow-up (globe, return point)
+Per user: Astrid's Globe is very large and stays in Astrid's workshop; the party returned to Barthen's Provisions. Updated: Sessions/2026/2026-12-13, Astrid's Globe, Items, Phandalin, index.
